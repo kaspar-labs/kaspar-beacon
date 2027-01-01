@@ -1,6 +1,6 @@
 # Αλλαγές / Changes
 
-## 0.1.3 (δοκιμαστική / test)
+## 0.1.5 (δοκιμαστική / test)
 
 - Ζωντανή λίστα beacons MikroTik, iBeacon και Eddystone
 - Ονόματα, ιστορικό και εξαγωγή CSV
