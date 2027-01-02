@@ -46,4 +46,4 @@ This repository holds the guides and material of the app. The source code is not
 
 ---
 
-KasPar Labs: Αλέξιος Κασνάκης, Θέμης Παρίντας. Not connected with MikroTik, Apple or Google. The names MikroTik, iBeacon and Eddystone belong to their owners.
+KasPar Labs: Αλέξης Κασνάκης, Θέμης Παρίντας. Not connected with MikroTik, Apple or Google. The names MikroTik, iBeacon and Eddystone belong to their owners.
